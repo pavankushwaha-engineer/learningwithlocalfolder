@@ -4,4 +4,6 @@
 here remote add means adding a folder(remote folder = github folder) in github origin.
 make sure before running this commond -> "git remote add origin" add this -> "https of new folder of github" too
 4 : now to verify remote, run this -> git remote -v
-5 : now to check which branch you are in run this ->git branch
+5 : now to check which branch you are in run this ->git branch :
+6 : now to change branch name use this commond -> git branch -M main (here "main" is a new name of branch)
+7 : now to push run this commond ->git push origin main 
