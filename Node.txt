@@ -1,0 +1,7 @@
+1 : first run git init commod 
+2 : then add and commit usiing git add . for add and for commit git commit (git add -A :to all add:)
+3 : now defore pushing run " git remote add origin " 
+here remote add means adding a folder(remote folder = github folder) in github origin.
+make sure before running this commond -> "git remote add origin" add this -> "https of new folder of github" too
+4 : now to verify remote, run this -> git remote -v
+5 : now to check which branch you are in run this ->git branch
